@@ -1,0 +1,24 @@
+# Data files (too large / competition terms)
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# OS
+.DS_Store
+Thumbs.db
